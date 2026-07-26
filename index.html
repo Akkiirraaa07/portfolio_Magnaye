@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sheera Mae Magnaye — Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,500&family=Petit+Formal+Script&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>
+  /* Set theme before paint to avoid a flash of the wrong theme */
+  (function(){
+    var saved = localStorage.getItem('theme');
+    var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+    var theme = saved || (prefersDark ? 'dark' : 'light');
+    document.documentElement.setAttribute('data-theme', theme);
+  })();
+</script>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a href="#top" class="nav-mark">Sheera Mae</a>
+    <nav class="links">
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#work">Work</a>
+      <a href="#tools">Tools</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle dark mode" aria-pressed="false">
+        <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="12" r="4"></circle>
+          <line x1="12" y1="2" x2="12" y2="4"></line>
+          <line x1="12" y1="20" x2="12" y2="22"></line>
+          <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+          <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+          <line x1="2" y1="12" x2="4" y2="12"></line>
+          <line x1="20" y1="12" x2="22" y2="12"></line>
+          <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+          <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+        </svg>
+        <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+        </svg>
+      </button>
+      <a href="assets/Sheera_Mae_Magnaye_Resume.pdf" download class="nav-resume">Resume</a>
+      <a href="#contact" class="nav-cta">Get in touch</a>
+    </div>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <div class="hero-bloom b1"></div>
+  <div class="hero-bloom b2"></div>
+  <div class="hero-bloom b3"></div>
+  <div class="wrap hero-inner">
+    <div class="eyebrow-line"><span class="rule"></span> Antipolo City, Rizal, Philippines</div>
+    <h1>Sheera Mae<br>Magnaye</h1>
+    <p class="role">Full‑stack developer &amp; UI/UX designer building intuitive, market‑ready digital experiences.</p>
+    <p class="blurb">Computer Science student and Accenture Cloud Elite Academy delegate blending full‑stack development, cloud infrastructure, and design — with an entrepreneurial eye for what actually ships.</p>
+    <div class="hero-actions">
+      <a href="#work" class="btn-primary">View the work</a>
+      <a href="assets/Sheera_Mae_Magnaye_Resume.pdf" download class="btn-ghost">Download résumé</a>
+      <a href="#contact" class="btn-ghost">Say hello</a>
+    </div>
+  </div>
+  <div class="scroll-cue"><span class="stem"></span> Scroll</div>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <div class="about-grid">
+      <div class="portrait-wrap">
+        <div class="portrait-frame">
+          <img src="assets\profile_formal.jpg" alt="Portrait of Sheera Mae Magnaye">
+        </div>
+        <div class="portrait-ring"></div>
+        <p class="portrait-tag">"Solving problems with a user‑first mindset."</p>
+      </div>
+      <div class="about-copy">
+        <div class="sec-eyebrow">About</div>
+        <h2 class="display" style="font-size:clamp(28px,3.4vw,38px); margin-bottom:22px;">Where <em>engineering</em> meets <em>design</em>.</h2>
+        <p>I combine software engineering, UI/UX design, and a bit of business strategy to build digital products that feel considered from the first click. My background spans full‑stack web development, cloud infrastructure, and visual design — so I can move from a Figma frame to a working Razor Pages app without losing the thread.</p>
+        <p>Most recently I was selected as a Cloud Elite Academy Delegate at Accenture and completed an AppDev traineeship with Microsoft, alongside volunteer design work for tech and hobbyist communities around Manila.</p>
+        <div class="chip-row">
+          <span class="chip">Full‑Stack Development</span>
+          <span class="chip">UI / UX Design</span>
+          <span class="chip">Cloud Infrastructure</span>
+          <span class="chip">Brand &amp; Graphic Design</span>
+          <span class="chip">E‑Commerce Strategy</span>
+        </div>
+
+        <div class="skills-panel">
+          <div class="cell">
+            <h4>Programming &amp; Data</h4>
+            <p>Java, C#, Python, SQL</p>
+          </div>
+          <div class="cell">
+            <h4>Web &amp; Frameworks</h4>
+            <p>HTML, CSS, JavaScript, ASP.NET Core, Razor Pages</p>
+          </div>
+          <div class="cell">
+            <h4>Cloud &amp; Tools</h4>
+            <p>Microsoft Azure, AWS, Git, GitHub, VS Code</p>
+          </div>
+          <div class="cell">
+            <h4>Design</h4>
+            <p>Figma, Canva, UI/UX, graphic design</p>
+          </div>
+          <div class="cell">
+            <h4>Core Skills</h4>
+            <p>DevOps, AI theory, problem‑solving</p>
+          </div>
+          <div class="cell">
+            <h4>Business</h4>
+            <p>E‑commerce, strategy, teamwork</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-eyebrow">Experience</div>
+      <h2 class="display">A path shaped by <em>doing</em>.</h2>
+    </div>
+
+    <div class="timeline">
+      <div class="t-item">
+        <div class="t-date">Apr 2026 — Jul 2026</div>
+        <div class="t-role">Academy Delegate, Cloud Elite</div>
+        <div class="t-org">Accenture · Mandaluyong City</div>
+        <div class="t-desc">Selected for an advanced specialization track in cloud infrastructure and architecture.</div>
+      </div>
+      <div class="t-item">
+        <div class="t-date">Feb 2026 — Apr 2026</div>
+        <div class="t-role">Microsoft AppDev OJT Trainee</div>
+        <div class="t-org">Accenture</div>
+        <div class="t-desc">Gained hands-on experience in enterprise application development and deployment frameworks.</div>
+      </div>
+      <div class="t-item">
+        <div class="t-date">Feb 2026 — Mar 2026</div>
+        <div class="t-role">Volunteer Graphics Designer</div>
+        <div class="t-org">Arduino Day Philippines (ADPH)</div>
+        <div class="t-desc">Produced branded social assets, event merchandise, and official certificates in Canva, and planned visual asset pipelines with cross-functional creative teams.</div>
+      </div>
+      <div class="t-item">
+        <div class="t-date">Jul 2021 — 2022</div>
+        <div class="t-role">SHS Representative / P.R.O.</div>
+        <div class="t-org">Fatima Antipolo Otaku Society (FAOS)</div>
+        <div class="t-desc">Managed marketing and public relations to streamline organization-wide communication and engagement.</div>
+      </div>
+    </div>
+
+    <div class="edu-org">
+      <div class="edu-card">
+        <h3>Education</h3>
+        <div class="edu-line"><span class="name">STI College, Ortigas–Cainta</span><span class="meta">BS Computer Science<br>2022 – 2026</span></div>
+        <div class="edu-line"><span class="name">Our Lady of Fatima University</span><span class="meta">STEM strand<br>2020 – 2022</span></div>
+        <div class="edu-line"><span class="name">Don Antonio de Zuzuarregui, Sr. Memorial Academy</span><span class="meta">Junior High<br>2016 – 2020</span></div>
+      </div>
+      <div class="edu-card">
+        <h3>Certifications &amp; recognition</h3>
+        <div class="edu-line"><span class="name">Certificate of Recognition — Web‑Based WIRE System</span><span class="meta">Alpha Tech Fest Capstone Symposium, STI Ortigas‑Cainta, 2025</span></div>
+        <div class="edu-line"><span class="name">JavaScript Essentials 1 &amp; 2</span><span class="meta">Cisco Networking Academy</span></div>
+        <div class="edu-line"><span class="name">Java Fundamentals</span><span class="meta">Oracle Academy</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="work">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-eyebrow">Selected work</div>
+      <h2 class="display">Brands, screens, and <em>small businesses</em> — designed end to end.</h2>
+    </div>
+
+    <div class="piece">
+      <div class="frame">
+        <div class="corner-mark"></div>
+        <div class="img-clip"><img src="assets\FINAL LOGO (2).png" alt="MerkaGo logo design variations"></div>
+      </div>
+      <div class="plate">
+        <div class="num">Branding</div>
+        <h3>MerkaGo!</h3>
+        <p>Logo and identity design for a fresh‑market grocery concept — exploring mark, wordmark, and colorway variations for a brand built around quick, friendly shopping trips.</p>
+        <div class="tags"><span>Logo design</span><span>Brand identity</span><span>Canva</span></div>
+      </div>
+    </div>
+
+    <div class="piece flip">
+      <div class="frame">
+        <div class="corner-mark"></div>
+        <div class="img-clip"><img src="assets\facebooksads.png" alt="Facebook ad poster designs"></div>
+      </div>
+      <div class="plate">
+        <div class="num">Social &amp; ads</div>
+        <h3>Facebook ad posters</h3>
+        <p>A set of promotional posters — Fresh Friday deals, a mystery‑box campaign, a loyalty voucher, and free‑delivery tracking — designed for a retail social feed.</p>
+        <div class="tags"><span>Ad design</span><span>Social media</span><span>Marketing</span></div>
+      </div>
+    </div>
+
+    <div class="piece">
+      <div class="frame">
+        <div class="corner-mark"></div>
+        <div class="img-clip"><img src="assets/COVER.png" alt="GeoWatch magazine cover design"></div>
+      </div>
+      <div class="plate">
+        <div class="num">Editorial</div>
+        <h3>GeoWatch magazine cover</h3>
+        <p>A cover concept for a gadget‑focused feature on precision tracking — balancing product photography with clean, confident typography.</p>
+        <div class="tags"><span>Cover design</span><span>Typography</span><span>Layout</span></div>
+      </div>
+    </div>
+
+    <div class="piece flip">
+      <div class="frame">
+        <div class="corner-mark"></div>
+        <div class="img-clip"><img src="assets\Gcash.png" alt="GCash cash-in and cash-out rate card design"></div>
+      </div>
+      <div class="plate">
+        <div class="num">Local business</div>
+        <h3>GCash cash‑in / cash‑out board</h3>
+        <p>A clear, easy‑to‑read rate card for a neighborhood GCash service — designed so customers can scan pricing at a glance.</p>
+        <div class="tags"><span>Info design</span><span>Small business</span></div>
+      </div>
+    </div>
+
+    <div class="piece">
+      <div class="frame">
+        <div class="corner-mark"></div>
+        <div class="img-clip"><img src="assets\SheePrems New.png" alt="Sheeprems rebranded pricelist and transaction mockups"></div>
+      </div>
+      <div class="plate">
+        <div class="num">Product redesign</div>
+        <h3>Sheeprems — new concept</h3>
+        <p>A refreshed pricelist and mobile transaction flow for a subscription‑reselling shop, softened with a warmer palette and clearer hierarchy than the original.</p>
+        <div class="tags"><span>UI redesign</span><span>Pricelist</span><span>Mobile mockups</span></div>
+      </div>
+    </div>
+
+    <div class="piece flip">
+      <div class="frame">
+        <div class="corner-mark"></div>
+        <div class="img-clip"><img src="assets\SheePrems old.png" alt="Sheeprems original streaming subscription pricelists"></div>
+      </div>
+      <div class="plate">
+        <div class="num">Product design</div>
+        <h3>Sheeprems — original pricelists</h3>
+        <p>The first‑generation pricelist library covering YouTube, Spotify, HBO Go, Prime Video, Netflix, and Crunchyroll plans for shared and solo tiers.</p>
+        <div class="tags"><span>Pricelist design</span><span>Streaming</span></div>
+      </div>
+    </div>
+
+     <div class="piece">
+      <div class="frame">
+        <div class="corner-mark"></div>
+        <div class="img-clip"><img src="assets\Sponsor.png" alt="Arduino Day Philippines event graphics, certificate, and volunteer badge design"></div>
+      </div>
+      <div class="plate">
+        <div class="num">Event branding</div>
+        <h3>Arduino Day Philippines</h3>
+        <p>Volunteer graphic design for ADPH — created a certificate of appreciation and a Facebook announcement post, unified under one circuit-inspired visual system built in Canva.</p>
+        <div class="tags"><span>Event branding</span><span>Social assets</span><span>Certificates</span></div>
+      </div>
+    </div>
+ 
+      <div class="piece">
+      <div class="frame">
+        <div class="corner-mark"></div>
+        <div class="img-clip"><img src="assets\For Participants.png" alt="Arduino Day Philippines event graphics, certificate, and volunteer badge design"></div>
+      </div>
+      <div class="plate">
+        <div class="num">Event branding</div>
+        <h3>Arduino Day Philippines</h3>
+        <p>Volunteer graphic design for ADPH — created a certificate of appreciation and a Facebook announcement post, unified under one circuit-inspired visual system built in Canva.</p>
+        <div class="tags"><span>Social post</span><span>Certificate design</span><span>Canva</span></div>
+      </div>
+    </div>
+ 
+    <div class="piece flip">
+      <div class="frame">
+        <div class="corner-mark"></div>
+        <div class="img-clip"><img src="assets\Screenshot 2026-07-26 161949.png" alt="WattsWise energy consumption dashboard UI design in Figma"></div>
+      </div>
+      <div class="plate">
+        <div class="num">UI/UX &middot; Figma</div>
+        <h3>WattsWise</h3>
+        <p>A dashboard concept that gives households a clear read on their daily and monthly electricity use by logging Meralco meter readings with AI. It turns raw readings into charts and history logs, estimates what individual appliances are costing based on real routines, and surfaces recommendations to help families stay ahead of their bill.</p>
+        <div class="tags"><span>Product design</span><span>Data visualization</span><span>Figma</span></div>
+        <a href="https://www.figma.com/design/jxSQaoyi455OT6EK12r6pP/Untitled?node-id=0-1&t=hsnqyCyr30E4guKF-1" target="_blank" rel="noopener" class="plate-link">View design in Figma <span class="arrow">&rarr;</span></a>
+      </div>
+    </div>
+ 
+  </div>
+
+  </div>
+</section>
+
+<section id="tools">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-eyebrow">Toolkit</div>
+      <h2 class="display">What I build <em>with</em>.</h2>
+    </div>
+    <div class="tools-grid">
+      <div class="tool-cell"><div class="t-icon">Ca</div><div class="t-name">Canva</div><div class="t-cat">Graphic edits</div></div>
+      <div class="tool-cell"><div class="t-icon">Ph</div><div class="t-name">Photo editing suite</div><div class="t-cat">Graphic edits</div></div>
+      <div class="tool-cell"><div class="t-icon">Fi</div><div class="t-name">Figma</div><div class="t-cat">Website design</div></div>
+      <div class="tool-cell"><div class="t-icon">Az</div><div class="t-name">Microsoft Azure</div><div class="t-cat">Cloud</div></div>
+      <div class="tool-cell"><div class="t-icon">Aw</div><div class="t-name">AWS</div><div class="t-cat">Cloud</div></div>
+      <div class="tool-cell"><div class="t-icon">Gh</div><div class="t-name">Git &amp; GitHub</div><div class="t-cat">Version control</div></div>
+      <div class="tool-cell"><div class="t-icon">Dr</div><div class="t-name">Google Drive &amp; Docs</div><div class="t-cat">Collaboration</div></div>
+      <div class="tool-cell"><div class="t-icon">Te</div><div class="t-name">Outlook &amp; Teams</div><div class="t-cat">Collaboration</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-eyebrow">Contact</div>
+      <h2 class="display">Let's build something <em>worth using</em>.</h2>
+    </div>
+    <p class="sub">Open to full‑stack development, UI/UX, and graphic design work — reach out and I'll get back to you shortly.</p>
+    <div class="contact-links">
+      <a href="mailto:magnaye.sheeramae@gmail.com">magnaye.sheeramae@gmail.com</a>
+      <a href="tel:+639772460566">+63 977 246 0566</a>
+      <a href="#top">Antipolo City, Rizal, PH</a>
+      <a href="assets\RESUME_Sheera Mae D. Magnaye.pdf" download>Download résumé</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <span class="script">Sheera Mae</span>
+  Designed &amp; built from Sheera's original CV and portfolio deck.
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
